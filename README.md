@@ -8,3 +8,7 @@
 - 🫵 I’m looking for violent, voting-age men willing to travel for meager pay
 - 👻 **BIPCI C♿︎rp** is a *🌐㍿*
 - **Ξ** How to reach me: message **lysergicaciddiethylamide.eth**
+
+
+
+            ![Visitor Count](https://profile-counter.glitch.me/YOUR_USERNAME/count.svg)
